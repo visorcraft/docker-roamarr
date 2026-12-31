@@ -95,7 +95,7 @@ The `ROAMARR_REF` build arg selects the git ref (branch, tag, or commit) of
 `visorcraft/roamarr` to build:
 
 ```bash
-# Default build (Roamarr v0.63.0, the release this image tracks)
+# Default build (Roamarr v0.64.0, the release this image tracks)
 make build
 # or: podman build --format docker -t roamarr .
 
